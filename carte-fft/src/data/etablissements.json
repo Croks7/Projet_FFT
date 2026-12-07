@@ -1008,7 +1008,7 @@
       "Étalement du cursus",
       "Accès aux installations sportives universitaires"
     ],
-    "amenagements": "Aménagement du rythme d'études : Année d'étude en 2 ans\n Choix de groupe de CM, TD &TP\nDispense d'assiduité\nValorisation de sa pratique au sein de son parcours de formation,\nAccès privilégié aux logements de la résidence universitaire sur critère sportif\nLicence L3P en distanciel",
+    "amenagements": "Aménagement du rythme d'études : Année d'étude en 2 ans\n Choix de groupe de CM, TD &TP\nDispense d'assiduité\nValorisation de sa pratique au sein de son parcours de formation,\nAccès privilégié aux logements de la résidence universitaire sur critère sportif\nLicence L3P SHN en distanciel (+ tutorat individualisé)",
     "filieres": [
       "Arts, Lettres et Langues",
       "Droit",
@@ -1016,7 +1016,9 @@
       "Ingénieur",
       "Maths-Informatique",
       "Sciences",
-      "STAPS"
+      "STAPS",
+      "Histoire-Géographie",
+      "Sciences Humaines"
     ],
     "formations_concernees": "Toutes les formations proposées sont concernées par ces aménagements",
     "club_proximite": "Pas de relation avec un club de proximité\n\nAccès privilégié aux installations sportives",
